@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://imsyrexx.github.io/parostok/sitemap.xml
