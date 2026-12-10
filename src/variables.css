@@ -1,0 +1,50 @@
+:root {
+
+    --color-bg: #F6F4EE;
+    --color-text: #22332A;
+    --color-accent: #2E6B46;
+    --color-accent-hover: #24573A;
+    --color-muted: #5E6D62;
+    --color-surface: #FFFFFF;
+    --color-border: #DEDAD0;
+    --color-focus: #E0A43A;
+
+    --font-title: 'PT Serif', Georgia, serif;
+    --font-body: 'PT Sans', Arial, sans-serif;
+
+    --fs-h1: 2.75rem;
+    --fs-h2: 1.875rem;
+    --fs-h3: 1.375rem;
+    --fs-lead: 1.125rem;
+    --fs-base: 1rem;
+    --fs-small: 0.875rem;
+
+    --lh-body: 1.6;
+    --lh-title: 1.2;
+    --fw-bold: 700;
+    --tracking-wide: 0.12em;
+
+    --step: 8px;
+    --container: 1200px;
+    --text-width: 34rem;
+    --form-width: 760px;
+    --radius-card: 10px;
+    --radius-button: 24px;
+    --border: 1px solid var(--color-border);
+    --underline: 2px;
+    --focus-ring: 3px solid var(--color-focus);
+    --focus-offset: 3px;
+
+    --footer-bg: #22332A;
+    --footer-text: #C9D3CB;
+    --shadow-card: 0 2px 8px rgba(34, 51, 42, .08);
+    --shadow-card-hover: 0 12px 24px rgba(34, 51, 42, .14);
+    --card-lift: translateY(-4px);
+
+    --duration: .25s;
+    --duration-appear: .6s;
+    --delay-step: .15s;
+    --easing: ease-out;
+    --lift: translateY(-2px);
+    --appear-shift: translateY(24px);
+}
