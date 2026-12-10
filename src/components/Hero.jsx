@@ -16,7 +16,7 @@ export default function Hero() {
                         {isOpen ? "Приймаємо замовлення до 20:00" : "Замовлення обробимо зранку"}
                     </p>
                 </div>
-                <img className="hero-photo" src="/images/hero.jpg" width="900" height="600"
+                <img className="hero-photo" src={`${import.meta.env.BASE_URL}images/hero.jpg`} width="900" height="600"
                      alt="Кімнатні рослини в горщиках біля вікна" />
             </div>
         </section>

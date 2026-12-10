@@ -2,7 +2,7 @@ export default function Header({ count }) {
     return (
         <header className="site-header">
             <div className="container header-inner">
-                <a className="logo" href="/">Паросток</a>
+                <a className="logo" href={import.meta.env.BASE_URL}>Паросток</a>
 
                 <nav className="main-nav">
                     <ul className="nav-list">
