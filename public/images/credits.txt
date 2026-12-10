@@ -1,0 +1,22 @@
+Джерела фотографій (Wikimedia Commons). Зображення обрізано до потрібного розміру.
+
+hero.jpg: F. D. Richards, CC BY-SA 2.0
+  https://commons.wikimedia.org/wiki/File:Houseplants_in_Michigan.jpg
+
+monstera.jpg: Princesleaf, CC BY-SA 3.0
+  https://commons.wikimedia.org/wiki/File:HK_SW_Leaves_with_holes.JPG
+
+ficus.jpg: Djibo Zanzot, CC BY-SA 4.0
+  https://commons.wikimedia.org/wiki/File:Ficus_lyrata_393081768.jpg
+
+calathea.jpg: Dinkun Chen, CC BY-SA 4.0
+  https://commons.wikimedia.org/wiki/File:Goeppertia_orbifolia_in_China_(2).jpg
+
+sansevieria.jpg: Mokkie, Public domain
+  https://commons.wikimedia.org/wiki/File:Sansevieria_in_pot.jpg
+
+zamioculcas.jpg: Mx Lucy, CC BY-SA 4.0
+  https://commons.wikimedia.org/wiki/File:Zamioculcas_zamiifolia.png
+
+pothos.jpg: Joydeep, CC BY-SA 3.0
+  https://commons.wikimedia.org/wiki/File:Epipremnum_aureum_31082012.jpg
